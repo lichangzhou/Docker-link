@@ -20,6 +20,7 @@
 > [官网反馈板](https://www.7359577.xyz/feedback/) 留一句「要测哪个 + 你的 Docker 环境」，我私发给你。
 > 测试 QQ 群：**1127739303**（领取与交流）。发现问题直接 [提交 BUG](https://github.com/lichangzhou/Docker-link/issues/new?template=bug_report.yml)，每条都会回复。
 
+> 官网与英文站：[中文站](https://www.7359577.xyz/) · [English site](https://en.7359577.xyz:8444)
 ---
 
 ## 📸 界面预览
