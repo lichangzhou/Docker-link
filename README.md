@@ -15,12 +15,10 @@
 
 </div>
 
-> **🟢 公测招募中。** Docker-Link 与 EvoLink 正在征集试用与 BUG 反馈。
-> **7 天专业版试用码**（激活后起算，每人一张）：在 [GitHub Issue](https://github.com/lichangzhou/Docker-link/issues/new) 或
-> [官网反馈板](https://www.7359577.xyz/feedback/) 留一句「要测哪个 + 你的 Docker 环境」，我私发给你。
-> 测试 QQ 群：**1127739303**（领取与交流）。发现问题直接 [提交 BUG](https://github.com/lichangzhou/Docker-link/issues/new?template=bug_report.yml)，每条都会回复。
-
-> 官网与英文站：[中文站](https://www.7359577.xyz/) · [English site](https://en.7359577.xyz:8444)
+> **🟢 Beta testing is open.** Docker-Link and EvoLink are looking for people to try them and find bugs.
+> **7-day Pro trial key** (starts at activation, one per person): open a [GitHub Issue](https://github.com/lichangzhou/Docker-link/issues/new) or comment on our [r/selfhosted intro](https://www.reddit.com/r/selfhosted/comments/1yng80p/new_project_megathread_week_of_17_dec_2026/) and tell us your Docker environment — I'll send a key privately.
+> Found a bug? [Report it here](https://github.com/lichangzhou/Docker-link/issues/new?template=bug_report.yml) — every report gets a reply.
+> Full docs & screenshots: [English site](https://en.7359577.xyz:8444/dockerlink.html) · [中文站](https://www.7359577.xyz/dockerlink.html)
 ---
 
 ## 📸 界面预览
