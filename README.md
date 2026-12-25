@@ -16,7 +16,7 @@
 </div>
 
 > **🟢 Beta testing is open.** Docker-Link and EvoLink are looking for people to try them and find bugs.
-> **7-day Pro trial key** (starts at activation, one per person): open a [GitHub Issue](https://github.com/lichangzhou/Docker-link/issues/new) or comment on our [r/selfhosted intro](https://www.reddit.com/r/selfhosted/comments/1yng80p/new_project_megathread_week_of_17_dec_2026/) and tell us your Docker environment — I'll send a key privately.
+> **7-day Pro trial key** (starts at activation, one per person): open a [GitHub Issue](https://github.com/lichangzhou/Docker-link/issues/new) or comment on our [r/selfhosted intro](https://www.reddit.com/r/selfhosted/comments/1ysxjig/new_project_megathread_week_of_24_dec_2026/) and tell us your Docker environment — I'll send a key privately.
 > Found a bug? [Report it here](https://github.com/lichangzhou/Docker-link/issues/new?template=bug_report.yml) — every report gets a reply.
 > Full docs & screenshots: [English site](https://en.7359577.xyz:8444/dockerlink.html) · [中文站](https://www.7359577.xyz/dockerlink.html)
 ---
@@ -96,6 +96,10 @@ docker run -d --name docker-link-agent --restart always \
 | **通知推送** | 企业微信应用消息（`text` 类型）推送更新与告警 |
 | **图标管理** | 在线图标源自动匹配 + 本地上传；自研项目官方图标走专用通道，不依赖公共 CDN |
 | **任务中心** | 更新 / 备份 / 批量操作的任务队列与进度可视化 |
+| **路径自适应与首次向导** | 粘贴任意 Compose → 部署前预检（路径 / 端口占用 / 风险）；识别群晖 / 威联通 / 飞牛 / Unraid / 绿联等 11 个平台路径习惯，首次确认本机根目录后自动改写外来路径，逐条展示可一键撤销；端口冲突自动给出空闲端口 |
+| **AI 对接（MCP Server）** | 内置标准 MCP 服务（`9082/mcp/`），**27 个工具**（11 只读 + 11 写 + 5 AI 智能）；Claude / ChatGPT / Cursor / 本地免费模型直接管容器；`diagnose_container` 聚合日志排障、`generate_compose` 按当前平台生成适配配置；只读免费、写操作按套餐分级且必须确认，全程审计 |
+| **模板市场** | 常用应用模板一键部署（浏览免费，免费版可试用 3 次，专业版解锁全部） |
+| **11 平台配置外置** | 各 NAS 路径规则抽成可插拔 `platforms.json`（群晖 DSM / 威联通 QTS / 飞牛 fnOS / Unraid / CasaOS / TrueNAS / 绿联 / 铁威马 / 极空间等），新增平台只改 JSON、不重编镜像 |
 | **导航主页** | 容器卡片墙 + 分组 + 背景模糊 + 大字标语时钟 + `Ctrl+F` 搜索 |
 
 ---
@@ -109,6 +113,7 @@ docker run -d --name docker-link-agent --restart always \
 | 前端 | **单文件** `static/index.html`，原生 JS + fetch，**零构建步骤** |
 | 部署 | 单容器 + `docker.sock` 只读挂载，端口 `9080` |
 | 远程节点 | 同镜像 `MODE=agent` |
+| AI 对接 | 同容器双进程 MCP Server（FastMCP，`9082/mcp/`，Bearer Token 鉴权） |
 
 **非前后端分离**，clone 下来改一个 HTML 就能换皮，适合自建与二次开发。
 
@@ -150,7 +155,10 @@ docker run -d --name docker-link-agent --restart always \
 | 企业微信告警 | ✅ 内置 | ❌ | ❌ | ❌ |
 | 更新检查 | ✅ 三层拉取兜底 | 部分 | ✅ | ✅ |
 | Compose | ✅ 文件即真相源 | ✅ | ✅ | ✅ |
-| 界面风格 | **绿色玻璃拟态** | 经典蓝 | 极简 | 现代深色 |
+| 路径自适应 | ✅ 11 平台自动改写 + 可撤销 | ❌ 商业版才有相对路径 | ❌ | ❌ |
+| MCP / AI 对接 | ✅ 内置 27 工具 | ❌ | ❌ | ❌ |
+| 多架构镜像 | ✅ amd64 + arm64 | ✅ | ✅ | ✅ |
+| 界面风格 | **iOS 27 液态玻璃** | 经典蓝 | 极简 | 现代深色 |
 
 ---
 
